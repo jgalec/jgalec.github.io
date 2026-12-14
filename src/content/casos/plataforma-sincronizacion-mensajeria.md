@@ -15,7 +15,7 @@ technologies:
 
 ## Problema
 
-Las agencias que usan GHL necesitan gestionar mensajes de WhatsApp sin abandonar sus flujos, automatizaciones, bots o procesos comerciales existentes. La solución debe conectar números de WhatsApp a subcuentas de agencia, sincronizar conversaciones en ambos sentidos y mantener aislados los datos de cada agencia.
+Las agencias que usan GHL necesitan gestionar mensajes de WhatsApp sin abandonar sus flujos, automatizaciones, bots o procesos comerciales existentes. La solución debía conectar números de WhatsApp a subcuentas de agencia, sincronizar conversaciones en ambos sentidos y mantener aislados los datos de cada agencia.
 
 ## Usuarios
 
@@ -49,7 +49,7 @@ La plataforma coordina el alta de agencias, la conexión de números y la sincro
 - Drizzle y Zod para persistencia tipada y contratos compartidos.
 - Redis Streams para eventos, coordinación, locks, leases y heartbeats.
 - Almacenamiento privado compatible con S3 para medios.
-- Docker Compose para desarrollo local; entrega a VPS y CI/CD definidos para etapas posteriores.
+- Docker Compose para desarrollo local.
 
 ## Decisiones y retos técnicos
 
@@ -61,10 +61,6 @@ La plataforma coordina el alta de agencias, la conexión de números y la sincro
 - Diseñar aislamiento real de datos entre agencias en una plataforma multi-tenant.
 - Planificar la retención de mensajes, limpieza de medios, reintentos, recuperación de consumidores y observabilidad antes de escalar el servicio.
 
-## Estado del proyecto
+## Resultado
 
-El MVP se encuentra en desarrollo. Las funcionalidades se implementan y validan de forma incremental antes de su entrega en producción.
-
-## Resultado esperado del MVP
-
-Validar que una agencia pueda conectar un número de WhatsApp a una subcuenta de GHL, crear contactos automáticamente y sincronizar mensajes bidireccionalmente en tiempo real, sin perder eventos ni producir duplicados silenciosos.
+El MVP se entregó al cliente. Permite que una agencia conecte un número de WhatsApp a una subcuenta de GHL, cree contactos automáticamente y sincronice mensajes en ambos sentidos.

@@ -15,7 +15,7 @@ technologies:
 
 ## Problem
 
-Agencies using GHL need to manage WhatsApp messages without leaving their existing workflows, automations, bots, or sales processes. The solution must connect WhatsApp numbers to agency subaccounts, synchronize conversations both ways, and keep each agency's data isolated.
+Agencies using GHL need to manage WhatsApp messages without leaving their existing workflows, automations, bots, or sales processes. The solution had to connect WhatsApp numbers to agency subaccounts, synchronize conversations both ways, and keep each agency's data isolated.
 
 ## Users
 
@@ -49,7 +49,7 @@ The platform coordinates agency onboarding, number connections, and bidirectiona
 - Drizzle and Zod for typed persistence and shared contracts.
 - Redis Streams for events, coordination, locks, leases, and heartbeats.
 - Private S3-compatible storage for media.
-- Docker Compose for local development; VPS delivery and CI/CD are defined for later stages.
+- Docker Compose for local development.
 
 ## Technical decisions and challenges
 
@@ -61,10 +61,6 @@ The platform coordinates agency onboarding, number connections, and bidirectiona
 - Design true data isolation between agencies in a multi-tenant platform.
 - Plan message retention, media cleanup, retries, consumer recovery, and observability before scaling the service.
 
-## Project status
+## Result
 
-The MVP is in development. Features are implemented and validated incrementally before production delivery.
-
-## Expected MVP outcome
-
-Validate that an agency can connect a WhatsApp number to a GHL subaccount, create contacts automatically, and synchronize messages bidirectionally in real time without losing events or silently creating duplicates.
+The MVP was delivered to the client. It lets an agency connect a WhatsApp number to a GHL subaccount, create contacts automatically, and synchronize messages both ways.
