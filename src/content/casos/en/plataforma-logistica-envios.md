@@ -5,10 +5,13 @@ role: backend
 order: 2
 sector: Logistics
 technologies:
+  - TypeScript
   - React
   - Express
+  - Hono
   - PostgreSQL
   - Supabase
+  - Redis
   - n8n
   - Docker
 ---
@@ -57,7 +60,8 @@ Platform for registering and operating international shipments with:
 - Authentication: secure administrative sessions.
 - CRM: Kommo through an HTTP/JSON intermediary layer between n8n and the Kommo API, which exposes simplified endpoints for frequent operations.
 - Logistics: CTT and GLS.
-- Supporting service: lightweight Hono proxy between n8n workflows and GLS Spain's B2B SOAP web service, transparently handling SSL and Content-Type requirements.
+- Supporting service: HTTP proxy in Hono and TypeScript between n8n workflows and GLS Spain's B2B SOAP web service. It exposes label generation, cancellation, and shipment tracking as JSON, so workflows do not have to parse XML.
+- Coordination: Redis as a lock so scheduled tracking does not run twice at the same time.
 - Automation: n8n for collections, labels, tracking, notifications, and incidents.
 - Deployment: Railway.
 
