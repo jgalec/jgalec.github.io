@@ -7,6 +7,7 @@ technologies:
   - n8n
   - Redis
   - Supabase
+  - OpenRouter
   - OpenAI
   - Kommo
   - Google Docs
@@ -59,7 +60,7 @@ AI sales support system that:
 - Data and memory: Supabase.
 - CRM: Kommo API.
 - Knowledge sources: Google Docs and Google Sheets APIs.
-- AI models: OpenAI API.
+- AI models: agents through OpenRouter; audio transcription and image analysis with the OpenAI API.
 
 ## Technical decisions
 

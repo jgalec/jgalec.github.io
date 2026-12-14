@@ -7,6 +7,7 @@ technologies:
   - n8n
   - Redis
   - Supabase
+  - OpenRouter
   - OpenAI
   - Kommo
   - Google Docs
@@ -59,7 +60,7 @@ Sistema de atención comercial con IA que:
 - Datos y memoria: Supabase.
 - CRM: API de Kommo.
 - Fuentes de conocimiento: API de Google Docs y Google Sheets.
-- Modelos de IA: API de OpenAI.
+- Modelos de IA: agentes a través de OpenRouter; transcripción de audio y análisis de imágenes con la API de OpenAI.
 
 ## Decisiones técnicas
 
