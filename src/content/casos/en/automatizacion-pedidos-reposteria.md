@@ -7,7 +7,8 @@ technologies:
   - n8n
   - Google Sheets
   - Kommo
-  - AI
+  - OpenRouter
+  - OpenAI
 ---
 
 ## Problem
@@ -49,7 +50,7 @@ Stage-based order lifecycle automation:
 - Orchestration: n8n.
 - Operational data, inventory, and catalogs: Google Sheets API.
 - CRM and stage-based orchestration: Kommo API.
-- Receipt validation: AI model connected through n8n.
+- AI models: OpenRouter for quotations and the OpenAI API to validate receipts.
 
 ## Technical decisions
 

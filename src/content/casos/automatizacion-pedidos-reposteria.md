@@ -7,7 +7,8 @@ technologies:
   - n8n
   - Google Sheets
   - Kommo
-  - IA
+  - OpenRouter
+  - OpenAI
 ---
 
 ## Problema
@@ -49,7 +50,7 @@ Automatización por etapas del ciclo de pedido:
 - Orquestación: n8n.
 - Datos operativos, inventario y catálogos: API de Google Sheets.
 - CRM y orquestación por etapas: API de Kommo.
-- Validación de comprobantes: modelo de IA conectado desde n8n.
+- Modelos de IA: OpenRouter para la cotización y la API de OpenAI para validar comprobantes.
 
 ## Decisiones técnicas
 
