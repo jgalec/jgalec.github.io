@@ -18,7 +18,7 @@ La inmobiliaria necesitaba un asistente comercial que respondiera preguntas inic
 ## Rol y responsabilidad
 
 - Diseñé e implementé los flujos conversacionales, la consulta de conocimiento e inventario, la clasificación comercial y la automatización de agenda.
-- Trabajé individualmente bajo dirección de un responsable; un compañero realizaba pruebas de QA y los hallazgos se resolvían en desarrollo.
+- Desarrollé la solución con la dirección de un responsable y las pruebas de QA de un compañero.
 
 ## Usuarios
 
@@ -65,7 +65,7 @@ La solución separa tres responsabilidades: un agente conversacional para atende
 - Procesar distintos formatos de entrada sin perder el flujo comercial.
 - Permitir que el flujo actualice solo las etapas comerciales autorizadas.
 
-## Límites y guardrails verificados
+## Límites y controles
 
 - La información general, el inventario y la agenda se consultan en fuentes distintas; el agente debe usar la fuente correspondiente antes de afirmar datos factuales.
 - El agente comercial no confirma una visita sin consultar el componente de agenda.

@@ -15,7 +15,7 @@ technologies:
 
 ## Problema
 
-Las agencias que usan GHL necesitan gestionar mensajes de WhatsApp sin abandonar sus flujos, automatizaciones, bots o procesos comerciales existentes. La solución debía conectar números de WhatsApp a subcuentas de agencia, sincronizar conversaciones en ambos sentidos y mantener aislados los datos de cada agencia.
+Las agencias que usan GoHighLevel (GHL) necesitan gestionar mensajes de WhatsApp sin abandonar sus flujos, automatizaciones, bots o procesos comerciales existentes. La solución debía conectar números de WhatsApp a subcuentas de agencia, sincronizar conversaciones en ambos sentidos y mantener aislados los datos de cada agencia.
 
 ## Usuarios
 

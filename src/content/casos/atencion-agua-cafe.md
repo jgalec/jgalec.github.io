@@ -13,12 +13,12 @@ technologies:
 
 ## Problema
 
-El objetivo principal era que los prospectos pudieran avanzar hacia una demostración de productos de dispensadores de agua o café. La atención debía responder consultas comerciales, reconocer el perfil de cada lead y ofrecer información adecuada sin depender de una única conversación genérica.
+El objetivo principal era que los prospectos pudieran avanzar hacia una demostración de dispensadores de agua o soluciones de café. La atención debía responder consultas comerciales, reconocer el perfil de cada lead y ofrecer información adecuada sin depender de una única conversación genérica.
 
 ## Rol y responsabilidad
 
 - Implementé el enrutamiento comercial, agentes por segmento, memoria conversacional, consultas de conocimiento y envío controlado de multimedia.
-- Trabajé individualmente bajo dirección de un responsable; un compañero realizaba pruebas de QA y los hallazgos se resolvían en desarrollo.
+- Desarrollé la solución con la dirección de un responsable y las pruebas de QA de un compañero.
 
 ## Usuarios
 
@@ -41,8 +41,8 @@ Sistema de atención comercial con IA que:
 ## Flujo principal
 
 1. Un mensaje llega desde el CRM.
-2. El centinela valida si la automatización debe atender el lead, procesa el tipo de contenido y agrupa mensajes cercanos para evitar respuestas fragmentadas.
-3. El selector valida la solicitud, recupera la segmentación comercial y deriva la consulta al agente adecuado.
+2. Un primer flujo valida si la automatización debe atender el lead, procesa el tipo de contenido y agrupa mensajes cercanos para evitar respuestas fragmentadas.
+3. Un enrutador valida la solicitud, recupera la segmentación comercial y deriva la consulta al agente adecuado.
 4. El agente consulta la memoria y las fuentes de conocimiento para generar una respuesta relevante.
 5. Si conviene apoyar la respuesta con contenido, el subagente multimedia selecciona audio, imagen o video mediante una salida estructurada y verifica que no se haya enviado repetidamente.
 6. El CRM recibe la respuesta y los registros operativos necesarios para mantener el seguimiento comercial.
@@ -73,7 +73,7 @@ Sistema de atención comercial con IA que:
 
 La IA clasifica, interpreta y produce respuestas estructuradas. El enrutamiento, las validaciones, el control de repetición, el registro de envíos y las acciones en CRM son decisiones deterministas del flujo.
 
-## Límites y guardrails verificados
+## Límites y controles
 
 - El flujo aplica reglas comerciales y operativas por segmento, sin mezclar condiciones entre perfiles.
 - Los precios, especificaciones, políticas y comparativas se consultan en fuentes controladas. El agente no inventa datos técnicos, condiciones, costos de despacho ni plazos.

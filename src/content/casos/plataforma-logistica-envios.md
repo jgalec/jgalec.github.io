@@ -19,7 +19,7 @@ La operación necesitaba centralizar en una sola plataforma la solicitud y gesti
 ## Rol y responsabilidad
 
 - Trabajé como programador backend, responsable de la arquitectura e implementación de la plataforma, su lógica de negocio, integraciones y automatizaciones operativas.
-- Trabajé individualmente bajo dirección de un responsable; un compañero realizaba pruebas de QA y los hallazgos se resolvían en desarrollo.
+- Desarrollé la solución con la dirección de un responsable y las pruebas de QA de un compañero.
 
 ## Usuarios
 
@@ -54,7 +54,7 @@ Plataforma para registrar y operar envíos internacionales con:
 - Backend: Express.
 - Datos: Supabase con PostgreSQL y actualizaciones en tiempo real.
 - Autenticación: sesiones administrativas seguras.
-- CRM: Kommo mediante una capa intermedia HTTP/JSON entre n8n y la API de Kommo. Gestiona y expone endpoints simplificados para operaciones frecuentes.
+- CRM: Kommo mediante una capa intermedia HTTP/JSON entre n8n y la API de Kommo, que expone endpoints simplificados para operaciones frecuentes.
 - Logística: CTT y GLS.
 - Servicio auxiliar: proxy ligero en Hono que actúa como intermediario entre los flujos de n8n y el servicio web SOAP B2B de GLS Spain, gestionando de forma transparente los requisitos de SSL y Content-Type.
 - Automatización: n8n para recogidas, etiquetas, tracking, notificaciones e incidencias.

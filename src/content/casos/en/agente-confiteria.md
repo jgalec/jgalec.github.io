@@ -19,7 +19,7 @@ The brand needed to automate frequently asked questions about its products. Resp
 ## Role and responsibility
 
 - I implemented conversational support and its connection to commercial knowledge sources.
-- I worked independently under a lead's direction; a teammate performed QA testing, and findings were resolved in development.
+- I developed the solution under a supervisor's direction, with QA testing by a teammate.
 
 ## Users
 
@@ -71,7 +71,7 @@ AI sales agent that:
 
 ## AI control principle
 
-AI interprets the question and writes the response. Catalog data, FAQs, and promotions must come from controlled sources; validations and commercial actions remain outside free model decisions.
+AI interprets the question and writes the response. Catalog data, FAQs, and promotions must come from controlled sources; validations and commercial actions remain outside the model's discretion.
 
 ## Result
 

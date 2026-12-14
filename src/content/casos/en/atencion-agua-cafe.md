@@ -13,12 +13,12 @@ technologies:
 
 ## Problem
 
-The main goal was to help prospects progress toward a demonstration of water-dispenser or coffee products. Customer support needed to answer sales inquiries, recognize each lead's profile, and provide appropriate information without relying on a single generic conversation.
+The main goal was to help prospects progress toward a demonstration of water dispensers or coffee solutions. Customer support needed to answer sales inquiries, recognize each lead's profile, and provide appropriate information without relying on a single generic conversation.
 
 ## Role and responsibility
 
 - I implemented sales routing, segment-specific agents, conversational memory, knowledge retrieval, and controlled multimedia delivery.
-- I worked independently under a lead's direction; a teammate performed QA testing, and findings were resolved in development.
+- I developed the solution under a supervisor's direction, with QA testing by a teammate.
 
 ## Users
 
@@ -41,8 +41,8 @@ AI sales support system that:
 ## Core workflow
 
 1. A message arrives from the CRM.
-2. A sentinel validates whether automation should handle the lead, processes the content type, and groups close messages to avoid fragmented responses.
-3. The selector validates the request, retrieves sales segmentation, and routes the inquiry to the right agent.
+2. A first workflow validates whether automation should handle the lead, processes the content type, and groups close messages to avoid fragmented responses.
+3. A router validates the request, retrieves sales segmentation, and routes the inquiry to the right agent.
 4. The agent queries memory and knowledge sources to generate a relevant response.
 5. If content supports the response, the multimedia subagent selects audio, images, or video through structured output and verifies it has not already been sent repeatedly.
 6. The CRM receives the response and operational records needed to preserve sales follow-up.

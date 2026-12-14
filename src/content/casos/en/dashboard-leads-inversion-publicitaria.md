@@ -21,7 +21,7 @@ The client needed to know which funnel stage their leads were in, which ads and 
 ## Role and responsibility
 
 - I developed the backend, data synchronization, dashboard, and tests.
-- I prepared the PostgreSQL migration and the production deployment.
+- I migrated persistence to PostgreSQL and prepared the production deployment.
 
 ## Users
 

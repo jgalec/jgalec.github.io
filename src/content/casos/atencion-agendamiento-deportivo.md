@@ -18,7 +18,7 @@ El centro deportivo necesitaba responder preguntas básicas sobre sus servicios 
 ## Rol y responsabilidad
 
 - Implementé la atención comercial, la consulta de conocimiento y cuatro agentes de agenda especializados por disciplina.
-- Trabajé individualmente bajo dirección de un responsable; un compañero realizaba pruebas de QA y los hallazgos se resolvían en desarrollo.
+- Desarrollé la solución con la dirección de un responsable y las pruebas de QA de un compañero.
 
 ## Usuarios
 
@@ -64,7 +64,7 @@ Sistema de atención comercial y agendamiento que:
 - Evitar que la IA confirme horarios sin una validación determinista contra las reglas de cada disciplina.
 - Mantener continuidad entre las preguntas iniciales y la reserva final.
 
-## Límites y guardrails verificados
+## Límites y controles
 
 - El agente puede comunicar precios, horarios, sedes, metodología general y requisitos desde fuentes controladas, pero no realiza recomendaciones deportivas personalizadas ni evaluaciones de rendimiento.
 - La disciplina se identifica antes de iniciar la recopilación de datos o invocar un gestor de agenda; si la intención es ambigua, el agente solicita aclaración.

@@ -18,7 +18,7 @@ El negocio quería automatizar la mayor parte de su ciclo de pedido: consulta de
 
 - Implementé los procesos de mayor complejidad dentro del ciclo de pedido e integré las etapas correspondientes del CRM.
 - La orquestación restante del pipeline se configuró desde Kommo para activar cada flujo cuando el lead alcanza la etapa correspondiente.
-- Trabajé individualmente bajo dirección de un responsable; un compañero realizaba pruebas de QA y los hallazgos se resolvían en desarrollo.
+- Desarrollé la solución con la dirección de un responsable y las pruebas de QA de un compañero.
 
 ## Usuarios
 

@@ -18,7 +18,7 @@ The sports center needed to answer basic questions about its services and let in
 ## Role and responsibility
 
 - I implemented the sales support, knowledge retrieval, and four discipline-specific scheduling agents.
-- I worked independently under a lead's direction; a teammate performed QA testing, and findings were resolved in development.
+- I developed the solution under a supervisor's direction, with QA testing by a teammate.
 
 ## Users
 

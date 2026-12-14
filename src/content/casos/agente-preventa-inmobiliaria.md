@@ -16,7 +16,7 @@ El equipo comercial necesitaba atender por WhatsApp las consultas iniciales sobr
 
 ## Rol y responsabilidad
 
-- Responsable técnico del diseño, la implementación y las pruebas del flujo en n8n y de las instrucciones de los agentes.
+- Fui responsable técnico del diseño, la implementación y las pruebas del flujo en n8n y de las instrucciones de los agentes.
 - Documenté las actualizaciones y sus validaciones en reportes para el cliente.
 
 ## Usuarios
@@ -57,7 +57,7 @@ Agente comercial capaz de:
 - Comunicar un resultado de agenda solo cuando la operación está confirmada.
 - Antes de cambiar una etapa automáticamente, comprobar que el lead no haya pasado a atención humana.
 
-## Límites y guardrails
+## Límites y controles
 
 - No realiza evaluaciones crediticias ni garantiza rentabilidad, disponibilidad, reservas o aprobaciones.
 - No solicita documentos ni información financiera sensible por el chat.

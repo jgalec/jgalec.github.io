@@ -18,7 +18,7 @@ The business wanted to automate most of its order lifecycle: stock lookups by lo
 
 - I implemented the most complex processes within the order lifecycle and integrated the corresponding CRM stages.
 - The remaining pipeline orchestration was configured in Kommo to trigger each workflow when the lead reaches the relevant stage.
-- I worked independently under a lead's direction; a teammate performed QA testing, and findings were resolved in development.
+- I developed the solution under a supervisor's direction, with QA testing by a teammate.
 
 ## Users
 

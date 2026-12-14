@@ -19,7 +19,7 @@ La marca necesitaba automatizar la atención de preguntas frecuentes sobre sus p
 ## Rol y responsabilidad
 
 - Implementé la atención conversacional y la conexión con las fuentes de conocimiento comerciales.
-- Trabajé individualmente bajo dirección de un responsable; un compañero realizaba pruebas de QA y los hallazgos se resolvían en desarrollo.
+- Desarrollé la solución con la dirección de un responsable y las pruebas de QA de un compañero.
 
 ## Usuarios
 
@@ -61,7 +61,7 @@ Agente comercial de IA para:
 - Evitar que el agente invente disponibilidad, precios o promociones que no existan en la fuente consultada.
 - Conservar el contexto comercial sin mezclar datos de clientes diferentes.
 
-## Límites y guardrails verificados
+## Límites y controles
 
 - El agente diferencia catálogo, calculadora, base operativa, preguntas frecuentes y promociones para consultar la fuente adecuada en cada caso.
 - No cotiza un producto con varias presentaciones sin confirmar primero cuál necesita el cliente.

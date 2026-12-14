@@ -21,7 +21,7 @@ El cliente necesitaba saber en qué etapa del embudo estaban sus leads, de qué 
 ## Rol y responsabilidad
 
 - Desarrollé el backend, la sincronización de datos, el dashboard y las pruebas.
-- Preparé la migración a PostgreSQL y el despliegue a producción.
+- Migré la persistencia a PostgreSQL y preparé el despliegue a producción.
 
 ## Usuarios
 

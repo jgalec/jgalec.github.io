@@ -18,7 +18,7 @@ The real estate company needed a sales assistant to answer initial questions abo
 ## Role and responsibility
 
 - I designed and implemented the conversational workflows, knowledge and inventory retrieval, sales classification, and scheduling automation.
-- I worked independently under a lead's direction; a teammate performed QA testing, and findings were resolved in development.
+- I developed the solution under a supervisor's direction, with QA testing by a teammate.
 
 ## Users
 

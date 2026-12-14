@@ -16,7 +16,7 @@ The sales team needed to handle initial WhatsApp inquiries about a pre-sale proj
 
 ## Role and responsibility
 
-- Technical lead for the design, implementation, and testing of the n8n workflow and the agent instructions.
+- I was the technical lead for the design, implementation, and testing of the n8n workflow and the agent instructions.
 - I documented updates and their validation in client reports.
 
 ## Users

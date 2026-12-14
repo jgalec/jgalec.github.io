@@ -19,7 +19,7 @@ The operation needed to centralize shipment requests and management in one platf
 ## Role and responsibility
 
 - I worked as a backend developer, responsible for the platform architecture and implementation, its business logic, integrations, and operational automations.
-- I worked independently under a lead's direction; a teammate performed QA testing, and findings were resolved in development.
+- I developed the solution under a supervisor's direction, with QA testing by a teammate.
 
 ## Users
 
@@ -54,7 +54,7 @@ Platform for registering and operating international shipments with:
 - Backend: Express.
 - Data: Supabase with PostgreSQL and real-time updates.
 - Authentication: secure administrative sessions.
-- CRM: Kommo through an HTTP/JSON intermediary layer between n8n and the Kommo API. It manages and exposes simplified endpoints for frequent operations.
+- CRM: Kommo through an HTTP/JSON intermediary layer between n8n and the Kommo API, which exposes simplified endpoints for frequent operations.
 - Logistics: CTT and GLS.
 - Supporting service: lightweight Hono proxy between n8n workflows and GLS Spain's B2B SOAP web service, transparently handling SSL and Content-Type requirements.
 - Automation: n8n for collections, labels, tracking, notifications, and incidents.
