@@ -2,7 +2,7 @@
 title: B2B messaging and GHL synchronization platform
 description: Multi-tenant MVP for synchronizing conversations between WhatsApp and GHL.
 role: backend
-order: 2
+order: 3
 sector: B2B SaaS
 technologies:
   - TypeScript

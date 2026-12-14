@@ -2,7 +2,7 @@
 title: International shipping logistics platform
 description: Platform for centralizing international shipment intake, operations, and tracking.
 role: backend
-order: 1
+order: 2
 sector: Logistics
 technologies:
   - React
