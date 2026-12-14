@@ -14,7 +14,7 @@ technologies:
 
 ## Problema
 
-La marca necesitaba automatizar la atención de preguntas frecuentes sobre sus productos, entre ellos obleas de amaranto y churros. La respuesta debía mantenerse actualizada con el catálogo, la información de la empresa y la promoción del día.
+La marca necesitaba automatizar la atención de preguntas frecuentes sobre sus productos. La respuesta debía mantenerse actualizada con el catálogo, la información de la empresa y la promoción del día.
 
 ## Rol y responsabilidad
 

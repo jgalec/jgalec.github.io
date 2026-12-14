@@ -71,7 +71,6 @@ Sistema de atención comercial y agendamiento que:
 - Cada gestor especializado normaliza fechas expresadas en lenguaje natural, valida el día, la franja, la zona horaria y la disponibilidad antes de confirmar una reserva.
 - Indoor incorpora validaciones adicionales de capacidad y límites de reserva asociados al plan del usuario.
 - Las respuestas de error devuelven estados estructurados y alternativas válidas dentro de la misma disciplina, en lugar de aceptar horarios inexistentes.
-- La información sensible de salud usada en la captación de leads requiere tratamiento especial y no se utilizará en ningún material público.
 
 ## Principio de control de IA
 

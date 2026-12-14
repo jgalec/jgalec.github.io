@@ -14,7 +14,7 @@ technologies:
 
 ## Problem
 
-The brand needed to automate frequently asked questions about its products, including amaranth wafers and churros. Responses had to stay current with the catalog, company information, and daily promotion.
+The brand needed to automate frequently asked questions about its products. Responses had to stay current with the catalog, company information, and daily promotion.
 
 ## Role and responsibility
 

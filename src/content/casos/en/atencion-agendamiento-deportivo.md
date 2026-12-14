@@ -71,7 +71,6 @@ Customer support and scheduling system that:
 - Each specialized manager normalizes natural-language dates, validates the day, time slot, time zone, and availability before confirming a booking.
 - Indoor training includes additional capacity and booking-limit validations tied to the user's plan.
 - Error responses return structured statuses and valid alternatives within the same discipline instead of accepting nonexistent times.
-- Sensitive health information used in lead capture requires special handling and will not be used in public material.
 
 ## AI control principle
 
