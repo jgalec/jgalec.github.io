@@ -7,9 +7,11 @@ technologies:
   - n8n
   - Supabase
   - OpenRouter
+  - OpenAI
   - Google Calendar
   - Kommo
   - Google Docs
+  - Google Sheets
 ---
 
 ## Problema
@@ -53,8 +55,8 @@ La solución separa tres responsabilidades: un agente conversacional para atende
 
 - Orquestación: n8n.
 - Datos y contexto: Supabase.
-- Modelos de IA: API de OpenRouter.
-- Fuentes de conocimiento e inventario: API de Google Docs.
+- Modelos de IA: agentes a través de OpenRouter; transcripción de audio y análisis de imágenes con la API de OpenAI.
+- Fuentes de conocimiento e inventario: API de Google Docs y Google Sheets.
 - Agenda: API de Google Calendar.
 - CRM: API de Kommo.
 

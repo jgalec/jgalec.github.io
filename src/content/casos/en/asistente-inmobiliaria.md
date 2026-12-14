@@ -7,9 +7,11 @@ technologies:
   - n8n
   - Supabase
   - OpenRouter
+  - OpenAI
   - Google Calendar
   - Kommo
   - Google Docs
+  - Google Sheets
 ---
 
 ## Problem
@@ -53,8 +55,8 @@ The solution separates three responsibilities: a conversational agent to assist 
 
 - Orchestration: n8n.
 - Data and context: Supabase.
-- AI models: OpenRouter API.
-- Knowledge and inventory sources: Google Docs API.
+- AI models: agents through OpenRouter; audio transcription and image analysis with the OpenAI API.
+- Knowledge and inventory sources: Google Docs and Google Sheets APIs.
 - Scheduling: Google Calendar API.
 - CRM: Kommo API.
 
