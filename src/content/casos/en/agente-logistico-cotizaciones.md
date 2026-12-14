@@ -8,6 +8,7 @@ technologies:
   - Supabase
   - OpenRouter
   - Kommo
+  - Google Docs
   - Google Sheets
 ---
 

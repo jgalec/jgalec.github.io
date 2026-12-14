@@ -9,6 +9,8 @@ technologies:
   - Supabase
   - OpenAI
   - Kommo
+  - Google Docs
+  - Google Sheets
 ---
 
 ## Problema

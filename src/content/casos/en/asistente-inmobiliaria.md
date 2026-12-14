@@ -9,6 +9,7 @@ technologies:
   - OpenRouter
   - Google Calendar
   - Kommo
+  - Google Docs
 ---
 
 ## Problem
