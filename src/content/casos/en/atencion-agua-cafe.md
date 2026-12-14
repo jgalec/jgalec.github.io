@@ -85,4 +85,4 @@ AI classifies, interprets, and produces structured responses. Routing, validatio
 
 ## Result
 
-A functional segmented sales support automation was delivered, with memory, multimedia handling, and interaction traceability, designed to facilitate demonstration coordination. Specific metrics remain confidential.
+A functional segmented sales support automation was delivered, with memory, multimedia handling, and interaction traceability, designed to facilitate demonstration coordination.

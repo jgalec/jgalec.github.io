@@ -69,4 +69,4 @@ The first version checked availability and created, rescheduled, and canceled vi
 
 ## Result
 
-A sales support agent integrated with the CRM was delivered, with customer support, media, and appointment management validated. Specific metrics remain confidential.
+A sales support agent integrated with the CRM was delivered, with customer support, media, and appointment management validated.

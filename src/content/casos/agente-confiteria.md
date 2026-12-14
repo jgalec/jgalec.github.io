@@ -75,4 +75,4 @@ La IA interpreta la pregunta y redacta la respuesta. Los datos de catálogo, pre
 
 ## Resultado
 
-Se entregó una automatización funcional de atención comercial basada en catálogo, preguntas frecuentes, información de marca y promociones diarias. Las métricas concretas permanecen confidenciales.
+Se entregó una automatización funcional de atención comercial basada en catálogo, preguntas frecuentes, información de marca y promociones diarias.

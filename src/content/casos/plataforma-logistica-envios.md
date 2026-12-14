@@ -70,4 +70,4 @@ Plataforma para registrar y operar envíos internacionales con:
 
 ## Resultado
 
-Se entregó una plataforma funcional que centraliza el registro, la operación y el seguimiento de envíos, junto con automatizaciones para las tareas logísticas antes manuales. Las métricas concretas permanecen confidenciales.
+Se entregó una plataforma funcional que centraliza el registro, la operación y el seguimiento de envíos, junto con automatizaciones para las tareas logísticas antes manuales.

@@ -57,4 +57,4 @@ Dashboard autenticado con:
 
 ## Resultado
 
-El dashboard se desplegó en producción y reúne en un solo lugar el seguimiento comercial y la inversión publicitaria. Las métricas concretas permanecen confidenciales.
+El dashboard se desplegó en producción y reúne en un solo lugar el seguimiento comercial y la inversión publicitaria.

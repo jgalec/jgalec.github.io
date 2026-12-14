@@ -63,4 +63,4 @@ The client needed to automate part of their WhatsApp support, especially initial
 
 ## Result
 
-A functional automation was delivered for initial support, recommendations, and quotations, with critical logic controlled by validations and deterministic rules. Specific metrics remain confidential.
+A functional automation was delivered for initial support, recommendations, and quotations, with critical logic controlled by validations and deterministic rules.

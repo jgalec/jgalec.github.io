@@ -75,4 +75,4 @@ AI interprets the question and writes the response. Catalog data, FAQs, and prom
 
 ## Result
 
-A functional sales support automation was delivered based on the catalog, FAQs, brand information, and daily promotions. Specific metrics remain confidential.
+A functional sales support automation was delivered based on the catalog, FAQs, brand information, and daily promotions.

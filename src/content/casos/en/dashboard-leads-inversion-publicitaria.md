@@ -57,4 +57,4 @@ Authenticated dashboard with:
 
 ## Result
 
-The dashboard was deployed to production and brings sales tracking and ad spend together in one place. Specific metrics remain confidential.
+The dashboard was deployed to production and brings sales tracking and ad spend together in one place.

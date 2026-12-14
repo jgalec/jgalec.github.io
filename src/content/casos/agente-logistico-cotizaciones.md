@@ -63,4 +63,4 @@ El cliente necesitaba automatizar una parte de la atención por WhatsApp, especi
 
 ## Resultado
 
-Se entregó una automatización funcional para atención inicial, recomendación y cotización, con la lógica crítica controlada por validaciones y reglas deterministas. Las métricas concretas permanecen confidenciales.
+Se entregó una automatización funcional para atención inicial, recomendación y cotización, con la lógica crítica controlada por validaciones y reglas deterministas.

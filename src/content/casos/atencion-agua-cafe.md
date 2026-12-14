@@ -85,4 +85,4 @@ La IA clasifica, interpreta y produce respuestas estructuradas. El enrutamiento,
 
 ## Resultado
 
-Se entregó una automatización funcional de atención comercial segmentada, con memoria, manejo multimedia y trazabilidad de interacciones, orientada a facilitar la coordinación de demostraciones. Las métricas concretas permanecen confidenciales.
+Se entregó una automatización funcional de atención comercial segmentada, con memoria, manejo multimedia y trazabilidad de interacciones, orientada a facilitar la coordinación de demostraciones.

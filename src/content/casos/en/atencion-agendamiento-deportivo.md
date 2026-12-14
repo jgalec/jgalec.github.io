@@ -78,4 +78,4 @@ AI detects intent, identifies the discipline, and structures request data. Avail
 
 ## Result
 
-A functional customer support and scheduling automation was delivered for four disciplines, with explicit separation between each service's rules. Specific metrics remain confidential.
+A functional customer support and scheduling automation was delivered for four disciplines, with explicit separation between each service's rules.

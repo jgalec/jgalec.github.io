@@ -80,4 +80,4 @@ La IA interpreta consultas, extrae datos y propone una salida estructurada. Las 
 
 ## Resultado
 
-Se entregó una automatización funcional de atención comercial y gestión de visitas, conectada al CRM y al calendario. Las métricas concretas permanecen confidenciales.
+Se entregó una automatización funcional de atención comercial y gestión de visitas, conectada al CRM y al calendario.

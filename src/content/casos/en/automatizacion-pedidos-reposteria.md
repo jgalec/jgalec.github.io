@@ -65,4 +65,4 @@ AI use is limited to interpreting the payment receipt and structuring needed inf
 
 ## Result
 
-A functional order lifecycle automation was delivered, coordinated from the CRM and connected to inventory, catalogs, payment validation, and production. Specific metrics remain confidential.
+A functional order lifecycle automation was delivered, coordinated from the CRM and connected to inventory, catalogs, payment validation, and production.

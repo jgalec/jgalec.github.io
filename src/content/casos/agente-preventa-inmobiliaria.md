@@ -69,4 +69,4 @@ La primera versión consultaba disponibilidad y creaba, reprogramaba y cancelaba
 
 ## Resultado
 
-Se entregó un agente de atención comercial integrado con el CRM, con validación de la atención, la multimedia y la gestión de citas. Las métricas concretas permanecen confidenciales.
+Se entregó un agente de atención comercial integrado con el CRM, con validación de la atención, la multimedia y la gestión de citas.

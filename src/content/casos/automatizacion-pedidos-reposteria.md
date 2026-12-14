@@ -65,4 +65,4 @@ El uso de IA se limita a interpretar el comprobante de pago y estructurar la inf
 
 ## Resultado
 
-Se entregó una automatización funcional del ciclo de pedido, coordinada desde el CRM y conectada con inventario, catálogos, validación de pago y producción. Las métricas concretas permanecen confidenciales.
+Se entregó una automatización funcional del ciclo de pedido, coordinada desde el CRM y conectada con inventario, catálogos, validación de pago y producción.

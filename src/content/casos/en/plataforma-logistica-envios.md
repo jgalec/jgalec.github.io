@@ -70,4 +70,4 @@ Platform for registering and operating international shipments with:
 
 ## Result
 
-A functional platform was delivered to centralize shipment intake, operations, and tracking, along with automations for previously manual logistics tasks. Specific metrics remain confidential.
+A functional platform was delivered to centralize shipment intake, operations, and tracking, along with automations for previously manual logistics tasks.

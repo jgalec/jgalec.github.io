@@ -80,4 +80,4 @@ AI interprets inquiries, extracts data, and proposes structured output. Decision
 
 ## Result
 
-A functional sales support and visit-management automation was delivered, connected to the CRM and calendar. Specific metrics remain confidential.
+A functional sales support and visit-management automation was delivered, connected to the CRM and calendar.

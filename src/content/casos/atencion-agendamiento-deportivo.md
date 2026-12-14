@@ -78,4 +78,4 @@ La IA detecta la intención, identifica la disciplina y estructura los datos de 
 
 ## Resultado
 
-Se entregó una automatización funcional de atención y agendamiento para cuatro disciplinas, con una separación explícita de las reglas de cada servicio. Las métricas concretas permanecen confidenciales.
+Se entregó una automatización funcional de atención y agendamiento para cuatro disciplinas, con una separación explícita de las reglas de cada servicio.
