@@ -10,6 +10,7 @@ const cases = defineCollection({
 		role: z.enum(['backend', 'automation']),
 		sector: z.string(),
 		technologies: z.array(z.string()),
+		order: z.number().default(0),
 	}),
 });
 

@@ -2,6 +2,7 @@
 title: Sales dashboard integrated with Sperant
 description: Work in progress to adapt a sales dashboard to a new real estate CRM.
 role: backend
+order: 4
 sector: Real estate
 technologies:
   - TypeScript

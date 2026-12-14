@@ -2,6 +2,7 @@
 title: Dashboard de leads e inversión con Kommo y Meta Ads
 description: Reportes comerciales que reúnen el embudo del CRM y la inversión en Meta Ads.
 role: backend
+order: 3
 sector: Inmobiliaria
 technologies:
   - TypeScript
